@@ -114,7 +114,7 @@ mark.filled{background:none;color:inherit;padding:0;border:0;white-space:pre-lin
 
 /* impression et PDF : texte noir sur blanc, sans éléments de navigation ni décor */
 @page{size:A4;margin:16mm 16mm 18mm;background:#fff;
-  @bottom-left{content:"Vision Plus — Informations légales";font:8pt/1 Manrope,Arial,sans-serif;color:#666}
+  @bottom-left{content:"Vision Plus IA — Informations légales";font:8pt/1 Manrope,Arial,sans-serif;color:#666}
   @bottom-right{content:"Page " counter(page) " / " counter(pages);font:8pt/1 Manrope,Arial,sans-serif;color:#666}}
 @media print{
   :root,html,html.theme-p1,html body,html.theme-p1 body{--night:#fff;background:#fff!important;background-color:#fff!important;color:#1a1a1a!important}
