@@ -353,7 +353,7 @@ function footer(){var f=document.createElement("footer");f.className="foot";
   '<div><h2>Aide</h2><ul><li><a href="faq.html">FAQ</a></li><li><a href="sav.html">SAV et Assistant</a></li><li><a href="sav.html#contact">Contact</a></li></ul></div>'+
   legalMenu()+'</div>'+
   '<nav class="foot-links" aria-label="Informations légales">'+LEGAL_DOCS.map(function(d){return '<a href="'+d[0]+'">'+d[1]+'</a>';}).join("")+'<button type="button" data-consent>Gestion du consentement</button></nav>'+
-  '<div class="foot-bottom"><span>© '+new Date().getFullYear()+' Vision Plus, service exploité par AX TECH. Tous droits réservés.</span>'+(PROTO?'<span class="proto-tag">'+A.icon("info")+" Version de présentation : les données restent dans votre navigateur.</span>":"")+"</div></div>";
+  '<div class="foot-bottom"><span>© '+new Date().getFullYear()+' Vision Plus IA. Tous droits réservés.</span>'+(PROTO?'<span class="proto-tag">'+A.icon("info")+" Version de présentation : les données restent dans votre navigateur.</span>":"")+"</div></div>";
   var slot=document.querySelector('[data-vp="footer"]');if(slot)slot.replaceWith(f);else document.body.appendChild(f);
   f.querySelectorAll("[data-consent]").forEach(function(b){b.onclick=openPrefs;});
   legalMenuInit(f);}
