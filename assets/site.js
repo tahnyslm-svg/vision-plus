@@ -362,7 +362,8 @@ function footer(){var f=document.createElement("footer");f.className="foot";
    Clavier : Entrée ou Espace ouvre et ferme, Échap ferme. Écran tactile : s'ouvre au toucher.
    Les PDF (docs/) sont générés par outils/generer-pdf-legaux.sh à partir des pages du site. */
 var LEGAL_DOCS=[
-  ["cgv.html","CGV","Vision-Plus-CGV.pdf","les conditions générales de vente"],
+  /* libellé « Conditions de vente » à la place de « CGV » (2026-12-21, demande de l’utilisatrice) : ligne du pied de page et panneau « Informations légales » */
+  ["cgv.html","Conditions de vente","Vision-Plus-CGV.pdf","les conditions générales de vente"],
   ["mentions-legales.html","Mentions légales","Vision-Plus-Mentions-legales.pdf","les mentions légales"],
   ["confidentialite.html","Politique de confidentialité","Vision-Plus-Politique-de-confidentialite.pdf","la politique de confidentialité"],
   ["cookies.html","Politique de cookies","Vision-Plus-Politique-cookies.pdf","la politique de cookies"]
