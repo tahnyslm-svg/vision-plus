@@ -114,6 +114,348 @@
    "doublage": null,
    "video": null,
    "miniature": null
+  },
+  "uk": {
+   "sous_titres": "assets/video/offre/sous-titres/uk.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ro": {
+   "sous_titres": "assets/video/offre/sous-titres/ro.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "sv": {
+   "sous_titres": "assets/video/offre/sous-titres/sv.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "da": {
+   "sous_titres": "assets/video/offre/sous-titres/da.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "nb": {
+   "sous_titres": "assets/video/offre/sous-titres/nb.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "fi": {
+   "sous_titres": "assets/video/offre/sous-titres/fi.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "cs": {
+   "sous_titres": "assets/video/offre/sous-titres/cs.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "sk": {
+   "sous_titres": "assets/video/offre/sous-titres/sk.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "hu": {
+   "sous_titres": "assets/video/offre/sous-titres/hu.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "bg": {
+   "sous_titres": "assets/video/offre/sous-titres/bg.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "hr": {
+   "sous_titres": "assets/video/offre/sous-titres/hr.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "sr": {
+   "sous_titres": "assets/video/offre/sous-titres/sr.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "vi": {
+   "sous_titres": "assets/video/offre/sous-titres/vi.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "zh-Hant": {
+   "sous_titres": "assets/video/offre/sous-titres/zh-Hant.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "sl": {
+   "sous_titres": "assets/video/offre/sous-titres/sl.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "lt": {
+   "sous_titres": "assets/video/offre/sous-titres/lt.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "lv": {
+   "sous_titres": "assets/video/offre/sous-titres/lv.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "et": {
+   "sous_titres": "assets/video/offre/sous-titres/et.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "th": {
+   "sous_titres": "assets/video/offre/sous-titres/th.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "bn": {
+   "sous_titres": "assets/video/offre/sous-titres/bn.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "mr": {
+   "sous_titres": "assets/video/offre/sous-titres/mr.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "id": {
+   "sous_titres": "assets/video/offre/sous-titres/id.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ms": {
+   "sous_titres": "assets/video/offre/sous-titres/ms.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ta": {
+   "sous_titres": "assets/video/offre/sous-titres/ta.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "te": {
+   "sous_titres": "assets/video/offre/sous-titres/te.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "fa": {
+   "sous_titres": "assets/video/offre/sous-titres/fa.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "gu": {
+   "sous_titres": "assets/video/offre/sous-titres/gu.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ur": {
+   "sous_titres": "assets/video/offre/sous-titres/ur.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "fil": {
+   "sous_titres": "assets/video/offre/sous-titres/fil.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ml": {
+   "sous_titres": "assets/video/offre/sous-titres/ml.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ne": {
+   "sous_titres": "assets/video/offre/sous-titres/ne.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "si": {
+   "sous_titres": "assets/video/offre/sous-titres/si.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ca": {
+   "sous_titres": "assets/video/offre/sous-titres/ca.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "hy": {
+   "sous_titres": "assets/video/offre/sous-titres/hy.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "am": {
+   "sous_titres": "assets/video/offre/sous-titres/am.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "kn": {
+   "sous_titres": "assets/video/offre/sous-titres/kn.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "sw": {
+   "sous_titres": "assets/video/offre/sous-titres/sw.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ka": {
+   "sous_titres": "assets/video/offre/sous-titres/ka.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "pa": {
+   "sous_titres": "assets/video/offre/sous-titres/pa.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "is": {
+   "sous_titres": "assets/video/offre/sous-titres/is.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "mk": {
+   "sous_titres": "assets/video/offre/sous-titres/mk.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "sq": {
+   "sous_titres": "assets/video/offre/sous-titres/sq.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "kk": {
+   "sous_titres": "assets/video/offre/sous-titres/kk.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "az": {
+   "sous_titres": "assets/video/offre/sous-titres/az.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "af": {
+   "sous_titres": "assets/video/offre/sous-titres/af.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "uz": {
+   "sous_titres": "assets/video/offre/sous-titres/uz.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "km": {
+   "sous_titres": "assets/video/offre/sous-titres/km.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "lo": {
+   "sous_titres": "assets/video/offre/sous-titres/lo.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "my": {
+   "sous_titres": "assets/video/offre/sous-titres/my.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ht": {
+   "sous_titres": "assets/video/offre/sous-titres/ht.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "mn": {
+   "sous_titres": "assets/video/offre/sous-titres/mn.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ig": {
+   "sous_titres": "assets/video/offre/sous-titres/ig.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "mg": {
+   "sous_titres": "assets/video/offre/sous-titres/mg.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "so": {
+   "sous_titres": "assets/video/offre/sous-titres/so.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "zu": {
+   "sous_titres": "assets/video/offre/sous-titres/zu.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "ha": {
+   "sous_titres": "assets/video/offre/sous-titres/ha.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
+  },
+  "yo": {
+   "sous_titres": "assets/video/offre/sous-titres/yo.vtt",
+   "doublage": null,
+   "video": null,
+   "miniature": null
   }
  }
 }

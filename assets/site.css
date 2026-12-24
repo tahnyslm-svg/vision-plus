@@ -717,6 +717,9 @@ html[lang="ar"],html[lang="fa"],html[lang="ur"]{--f-display:"Segoe UI","Geeza Pr
 html[lang="ar"] *,html[lang="fa"] *,html[lang="ur"] *{letter-spacing:0!important}
 html[lang="he"]{--f-display:"Segoe UI","Arial Hebrew","Noto Sans Hebrew",Arial,sans-serif;--f-body:"Segoe UI","Arial Hebrew","Noto Sans Hebrew",Arial,sans-serif}
 html[lang="hi"] *,html[lang="mr"] *,html[lang="ne"] *,html[lang="bn"] *,html[lang="th"] *,html[lang="km"] *,html[lang="lo"] *,html[lang="my"] *,html[lang="si"] *,html[lang="ta"] *,html[lang="te"] *,html[lang="kn"] *,html[lang="ml"] *,html[lang="gu"] *,html[lang="pa"] *{letter-spacing:0!important}
+/* Écritures hautes (signes empilés au-dessus et au-dessous) : interligne des titres élargi pour que les lignes ne se chevauchent pas */
+:root:root:root:is([lang="th"],[lang="lo"],[lang="si"],[lang="kn"],[lang="te"],[lang="ml"],[lang="ta"],[lang="bn"],[lang="hi"],[lang="mr"],[lang="ne"],[lang="gu"],[lang="pa"],[lang="am"]) :is(h1,h2,h3,h4,.h-xl,.h-l,.vh-title){line-height:1.32!important}
+:root:root:root:is([lang="km"],[lang="my"]) :is(h1,h2,h3,h4,.h-xl,.h-l,.vh-title){line-height:1.5!important}
 
 /* droite-à-gauche : l'assistant d'accueil passe à gauche pour ne pas masquer le titre (ordinateur) */
 @media (min-width:761px){[dir="rtl"] .axbot{right:auto;left:calc(14px + env(safe-area-inset-left,0px));transform-origin:0 100%}}

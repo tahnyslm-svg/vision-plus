@@ -73,6 +73,10 @@ function build(){
   tabHtml.splice(4,0,'<button type="button" class="m-more" id="m-help-btn" aria-haspopup="true" aria-expanded="false" aria-controls="m-help"'+(HELP_PAGES[page]?" data-active":"")+'><span class="m-ti">'+A.icon("help")+"</span><span>Aide</span></button>");
   bar.innerHTML=tabHtml.join("");
   document.body.appendChild(bar);
+  /* une langue aux libellés longs fait déborder la barre : on passe aux onglets de même largeur (libellé sur deux lignes, police réduite ; un mot encore trop long est coupé en dernier recours) */
+  function fitBar(){var items=[].slice.call(bar.children);bar.classList.remove("m-serre");items.forEach(function(it){var s=it.lastElementChild;if(s){s.style.fontSize="";s.style.overflowWrap="";}});var cs=getComputedStyle(bar),br=bar.getBoundingClientRect(),lo=br.left+parseFloat(cs.paddingLeft)-.5,hi=br.right-parseFloat(cs.paddingRight)+.5;if(!items.some(function(it){var r=it.getBoundingClientRect();return r.left<lo||r.right>hi;}))return;bar.classList.add("m-serre");items.forEach(function(it){var s=it.lastElementChild;if(!s)return;var f0=parseFloat(getComputedStyle(s).fontSize),f=f0;function over(){return s.scrollWidth>s.clientWidth+1||s.scrollHeight>s.clientHeight+1;}while(f>8&&over()){f-=.5;s.style.fontSize=f+"px";}if(over()){s.style.overflowWrap="anywhere";s.style.fontSize="";f=f0;while(f>7.5&&over()){f-=.5;s.style.fontSize=f+"px";}}});}
+  requestAnimationFrame(fitBar);setTimeout(fitBar,400);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitBar);
+  document.addEventListener("vp:lang",function(){requestAnimationFrame(fitBar);});addEventListener("resize",fitBar);
   popMenu(bar.querySelector("#m-help-btn"),"m-help","Aide",helpItems(A));
   /* toucher l’onglet déjà actif : retour au début de l’écran (et à la liste des services) */
   bar.addEventListener("click",function(e){var a=e.target.closest("a");if(!a||a.getAttribute("aria-current")!=="page")return;
