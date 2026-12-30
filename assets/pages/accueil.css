@@ -122,6 +122,22 @@
 .eq-more:hover{background:rgba(40,120,232,.35);box-shadow:0 0 18px rgba(60,150,255,.6)}
 .eq-more:focus-visible,.eq-x:focus-visible{outline:2px solid #BCE4FF;outline-offset:3px}
 .eq-card[data-mod="accueil"]{border-color:var(--eq-line-hi);box-shadow:inset 0 1px 0 rgba(200,228,255,.25),0 0 30px -6px rgba(60,150,255,.6),0 24px 40px -28px rgba(0,0,0,.9)}
+/* Sandy, fondatrice, qui dirige toute l’équipe (2026-12-28) : carte large au-dessus des modules */
+.eq-lead{position:relative;display:grid;grid-template-columns:minmax(150px,220px) 1fr;grid-template-areas:"pic id" "pic txt";column-gap:clamp(18px,2.6vw,40px);row-gap:12px;
+  align-content:center;max-width:1040px;margin:0 auto clamp(22px,2.4vw,34px);padding:16px clamp(18px,2.6vw,36px) 16px 16px;border-radius:20px;background:var(--eq-glass);
+  border:1px solid var(--eq-line-hi);box-shadow:inset 0 1px 0 rgba(200,228,255,.25),0 0 36px -6px rgba(60,150,255,.6),0 24px 40px -28px rgba(0,0,0,.9)}
+.eq-lead::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.1),rgba(255,255,255,0) 32%)}
+.eq-lead-pic{grid-area:pic;position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;
+  background:radial-gradient(70% 60% at 50% 75%,rgba(50,140,255,.45),rgba(10,30,70,0) 72%),linear-gradient(180deg,#0B1D3E,#081530)}
+.eq-lead-pic::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(0deg,rgba(8,20,44,.9),rgba(8,20,44,0))}
+.eq-lead-img{position:absolute;left:-14%;top:2%;width:128%;max-width:none;height:auto}
+.eq-lead-id{grid-area:id;align-self:end;display:grid;gap:8px;justify-items:start;min-width:0}
+.eq-lead-txt{grid-area:txt;align-self:start;margin:0;max-width:64ch;color:#D6E3F3;font-size:clamp(.92rem,1.05vw,1.04rem);line-height:1.55}
+@media (max-width:760px){
+  .eq-lead{grid-template-columns:38% 1fr;grid-template-areas:"pic id" "txt txt";column-gap:12px;padding:14px}
+  .eq-lead-id{align-self:center}
+  .eq-lead-txt{font-size:.9rem}
+}
 @media (max-width:760px){
   .eq-cards{grid-template-columns:1fr;gap:14px}
   .eq-card-top{grid-template-columns:38% 1fr}
@@ -206,6 +222,8 @@ html.eq-lock{overflow:hidden}
 .eq-mos-n{margin:0;font:700 .95rem/1.15 var(--f-display);color:#fff}
 .eq-mos-r{margin:0;font-size:.74rem;line-height:1.3;color:#9FC6EE}
 .eq-mos-i:first-child .eq-mos-img{border-color:#BCE4FF;box-shadow:0 0 16px rgba(120,185,255,.65)}
+.eq-mos-i.is-lead{grid-column:1/-1}
+.eq-mos-i.is-lead .eq-mos-img{max-width:110px}
 @media (max-width:760px){.eq-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:16px 12px}.eq-mos-img{max-width:84px}}
 
 /* haut contraste : les contours restent visibles, les reflets disparaissent */
