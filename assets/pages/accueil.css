@@ -225,6 +225,11 @@ html.eq-lock{overflow:hidden}
 .eq-mos-i.is-lead{grid-column:1/-1}
 .eq-mos-i.is-lead .eq-mos-img{max-width:110px}
 @media (max-width:760px){.eq-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:16px 12px}.eq-mos-img{max-width:84px}}
+/* mosaïque : la dernière ligne incomplète est centrée (2026-12-30, 11 personnes sous Sandy) */
+.eq-mosaic{display:flex;flex-wrap:wrap;justify-content:center;--mos-col:5;--mos-gap:12px;column-gap:var(--mos-gap)}
+.eq-mos-i{flex:0 0 calc((100% - (var(--mos-col) - 1) * var(--mos-gap)) / var(--mos-col))}
+.eq-mos-i.is-lead{flex-basis:100%}
+@media (max-width:760px){.eq-mosaic{--mos-col:2;--mos-gap:10px}}
 
 /* haut contraste : les contours restent visibles, les reflets disparaissent */
 @media (forced-colors:active){.eq-card,.eq-gain-in,.eq-mosaic,.eq-dlg,.eq-more,.vh-tag{border:1px solid CanvasText}.vh-bg{display:none}}
