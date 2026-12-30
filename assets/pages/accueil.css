@@ -85,7 +85,8 @@
 .eq-cards{list-style:none;margin:0;padding:0;display:grid;gap:clamp(14px,1.6vw,22px);grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:1000px){.eq-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:1280px){.eq-cards.is-main{grid-template-columns:repeat(5,minmax(0,1fr))}
-  .eq-cards.is-sect{grid-template-columns:repeat(3,calc((100% - 4 * clamp(14px,1.6vw,22px)) / 5));justify-content:center}}
+  .eq-cards.is-sect{grid-template-columns:repeat(3,calc((100% - 4 * clamp(14px,1.6vw,22px)) / 5));justify-content:center}
+  .eq-cards.is-main>li:nth-child(5n+1):last-child{grid-column:3}}
 .eq-sub{margin:clamp(36px,4vw,56px) 0 18px;text-align:center;font:600 clamp(1.15rem,1.8vw,1.45rem)/1.25 var(--f-display);color:#fff}
 .eq-card{position:relative;display:flex;flex-direction:column;gap:12px;padding:14px 14px 16px;border-radius:18px;background:var(--eq-glass);
   border:1px solid var(--eq-line);box-shadow:inset 0 1px 0 rgba(200,228,255,.18),0 0 22px -6px var(--eq-glow),0 24px 40px -28px rgba(0,0,0,.9);
@@ -169,6 +170,10 @@
 .eq-dlg-txt{margin:0;font-size:1.05rem;line-height:1.55;color:#DCE7F5;max-width:52ch}
 .eq-ex{margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:.9rem;line-height:1.45;color:#BFD0E6}
 .eq-ex b{font:600 .7rem/1 var(--f-display);letter-spacing:.12em;text-transform:uppercase;color:#8EC6FF;padding:4px 8px;border-radius:6px;background:rgba(40,120,232,.18);border:1px solid rgba(72,150,255,.35)}
+/* fiche de Hana (2026-12-30) : accroche du visuel de l’utilisatrice et missions (pas de spécialistes) */
+.eq-dlg-hook{margin:0;font:700 clamp(1.15rem,2vw,1.5rem)/1.25 var(--f-display);color:#fff}
+.eq-dlg-l{padding:4px 2px 0;border-top:0;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px 18px}
+.eq-dlg-l li{font-size:.95rem}
 .eq-dlg-sub{margin:6px 0 0;font:600 .8rem/1 var(--f-display);letter-spacing:.22em;text-transform:uppercase;color:#8EC6FF}
 .eq-spec{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .eq-spec-i{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start;padding:14px;border-radius:14px;background:var(--eq-glass);border:1px solid rgba(72,150,255,.35)}
